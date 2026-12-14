@@ -7,7 +7,7 @@
 </div>
 
 <div style="display: flex; justify-content: center; align-items: center; gap: 15px; flex-wrap: wrap;">
-  <a href="https://allenge007.github.io/My_Blog/">
+  <a href="https://www.allenge.me/">
     <img src="https://img.shields.io/badge/🌐_My_Blog-Visit_Now-blue?style=for-the-badge" alt="Blog">
   </a>
   <a href="https://github.com/allenge007">
@@ -22,7 +22,7 @@
 
 - **Learning**: Advanced data structures and competitive programming
 - **Ask me about**: Programming, algorithms, and software development
-- **I regularly write articles on**: [My Blog](https://allenge007.github.io/My_Blog/)
+- **I regularly write articles on**: [My Blog](https://www.allenge.me/blog/)
 
 ---
 
@@ -86,7 +86,7 @@
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- 🔥 Check out my latest articles on [My Blog](https://allenge007.github.io/My_Blog/)
+- 🔥 Check out my latest articles on [My Blog](https://www.allenge.me/blog/)
 - 💡 Algorithm tutorials and problem-solving techniques
 - 🛠️ Programming tips and best practices
 - 📚 Learning resources and study notes
@@ -98,7 +98,7 @@
 
 <div align="center">
 
-[![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://allenge007.github.io/My_Blog/)
+[![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://www.allenge.me/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/allenge007)
 
 </div>
